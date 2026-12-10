@@ -21,6 +21,7 @@ Si vous utilisez mon découpage en composants React, veuillez me créditer en me
 Ce projet à été construit avec ces technologies :
 
 - ``React.js``
+- ``Vite``
 - ``Sass``
 - ``VSCode``
 - ``Vercel``
