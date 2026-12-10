@@ -7,6 +7,7 @@ const LINES = [
   { ok: 'Started portfolio.service' },
   { ok: `Mounted /home/bryan/projects (${projects.length} entries)` },
   { ok: 'Loaded stack: React · Next.js · Node.js · Prisma' },
+  { ok: 'Loaded python3: pandas · scikit-learn · Jupyter' },
   { ok: 'Connected AI modules: Mistral · Claude · LlamaIndex' },
   { ok: 'Reached target: interactive terminal' },
   { text: '' },

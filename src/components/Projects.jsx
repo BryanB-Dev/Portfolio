@@ -47,6 +47,7 @@ function Card({ p }) {
           </Ext>
         )}
         {p.private && <span className="badge">private repo</span>}
+        {p.coursework && <span className="badge">course project</span>}
       </footer>
     </article>
   );

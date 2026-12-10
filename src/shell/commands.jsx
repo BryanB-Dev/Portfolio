@@ -39,7 +39,7 @@ function ProjectRows({ list }) {
       <tbody>
         {list.map((p) => (
           <tr key={p.id}>
-            <td className="c-muted">{p.private ? '-rw-------' : '-rw-r--r--'}</td>
+            <td className="c-muted">{p.private ? '-rw-------' : p.coursework ? '-rw-r-----' : '-rw-r--r--'}</td>
             <td className="c-muted">{p.year}</td>
             <td>
               <ProjectLink id={p.id}>{p.id}.md</ProjectLink>
@@ -221,7 +221,8 @@ export const commands = {
       if (p && !url) {
         return fail(
           <Err>
-            open: {p.name} lives in a private repository. Read about it with <Run cmd={`less ${p.id}`} />.
+            open: {p.name} {p.coursework ? 'is a course project, not published' : 'lives in a private repository'}. Read
+            about it with <Run cmd={`less ${p.id}`} />.
           </Err>,
         );
       }
