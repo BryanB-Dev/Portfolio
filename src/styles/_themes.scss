@@ -1,0 +1,73 @@
+// Each theme sets the same tokens. `bryanos` is the default.
+:root,
+[data-theme='bryanos'] {
+  --bg: #0b0912;
+  --win: #110e1a;
+  --panel: #19142a;
+  --line: #2d2546;
+  --fg: #ebe6f6;
+  --muted: #9a91b0;
+  --accent: #c792ff;
+  --accent-2: #ff8bd8;
+  --green: #8ee6a8;
+  --yellow: #f6d37a;
+  --red: #ff8a9a;
+  --blue: #8ab4ff;
+  --cyan: #7ee0ef;
+  --selection: rgb(199 146 255 / 0.32);
+  color-scheme: dark;
+}
+
+[data-theme='phosphor'] {
+  --bg: #020a04;
+  --win: #04110a;
+  --panel: #08190f;
+  --line: #163a24;
+  --fg: #c2f7d0;
+  --muted: #74b38a;
+  --accent: #3dff8f;
+  --accent-2: #c3ff5c;
+  --green: #3dff8f;
+  --yellow: #dcff7a;
+  --red: #ff8383;
+  --blue: #7affd4;
+  --cyan: #63f5e3;
+  --selection: rgb(61 255 143 / 0.28);
+  color-scheme: dark;
+}
+
+[data-theme='amber'] {
+  --bg: #0c0700;
+  --win: #130c02;
+  --panel: #1d1306;
+  --line: #3d2a0c;
+  --fg: #ffdcab;
+  --muted: #c2955b;
+  --accent: #ffb000;
+  --accent-2: #ff8a1f;
+  --green: #ffc94d;
+  --yellow: #ffe08a;
+  --red: #ff7d55;
+  --blue: #ffcf80;
+  --cyan: #ffd27a;
+  --selection: rgb(255 176 0 / 0.28);
+  color-scheme: dark;
+}
+
+[data-theme='paper'] {
+  --bg: #ece6da;
+  --win: #fbf8f2;
+  --panel: #f2ede3;
+  --line: #d9cfbe;
+  --fg: #28222f;
+  --muted: #655d71;
+  --accent: #7433e0;
+  --accent-2: #b8237a;
+  --green: #17714a;
+  --yellow: #8a5b00;
+  --red: #bf2443;
+  --blue: #1f50c2;
+  --cyan: #0a6577;
+  --selection: rgb(116 51 224 / 0.2);
+  color-scheme: light;
+}
