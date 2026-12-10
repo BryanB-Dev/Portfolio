@@ -1,50 +1,46 @@
 <h2 align="center">
-  Portfolio - BryanB-Dev<br/>
-  <a href="https://bryanb-dev.vercel.app/" target="_blank">bryanb-dev.vercel.app</a>
+  BryanOS · Portfolio<br/>
+  <a href="https://bryanb-dev.vercel.app/">bryanb-dev.vercel.app</a>
 </h2>
 <div align="center">
-  <img alt="Demo" src="./images/readme-img.png" />
+  <img alt="The portfolio: a terminal window with a pixel BRYAN logo, neofetch-style info and a tmux status bar" src="./images/readme-img.png" />
 </div>
 
+My portfolio, built as a terminal you can actually use. Every section is the output of a command, and a real shell waits at the bottom of the page.
 
+## What you can do
 
-## 
+- **Type commands** in the shell: `help`, `projects ai`, `less sportsee`, `cd projects`, `ls -a`, `theme amber`… Tab completes, ↑ ↓ browse the history.
+- **Search everything** with <kbd>Ctrl</kbd> + <kbd>K</kbd>: sections, projects (by name or by tool), commands, themes and links.
+- **Grep the stack**: click a tool to list the projects that use it.
+- **Read a project** in a `less`-style pager: <kbd>q</kbd> quits, <kbd>j</kbd> / <kbd>k</kbd> scroll, <kbd>n</kbd> / <kbd>p</kbd> jump to the next or previous project.
+- **Browse my journey** as a `git log --graph`, and expand each commit.
+- **Switch themes**: `bryanos`, `phosphor`, `amber` and `paper` (light). The GitHub stats cards follow the colors.
+- **Find the easter eggs.** Start with `ls -a`.
 
-Vous pouvez cloner ce dépôt pour le modifier et apporter des changements selon vos besoins. Ce projet est inspiré du Portfolio de [Soumyajit4419](https://github.com/soumyajit4419/Portfolio) principalement dans sa structure et son ergonomie globale.
+The page respects `prefers-reduced-motion` (no boot sequence, no typing effect), works with the keyboard only, and adapts to phones. Old links such as `/projects` or `/skills` land on the matching section.
 
-J'ai découpé moi-même les composants React et n'ai pas utilisé Bootstrap contrairement à lui. J'ai opté pour Sass à la place pour le style.
+## Built with
 
-Si vous utilisez mon découpage en composants React, veuillez me créditer en mentionnant [BryanB-Dev](https://github.com/BryanB-Dev/Portfolio) dans vos remerciements.
+React 19, Vite 8 and Sass, with JetBrains Mono self-hosted. No UI library. Deployed on Vercel.
 
-## Construit avec
+## Run it
 
-Ce projet à été construit avec ces technologies :
+```bash
+npm install
+npm start       # http://localhost:3000
+npm run build   # outputs to build/
+```
 
-- ``React.js``
-- ``Vite``
-- ``Sass``
-- ``VSCode``
-- ``Vercel``
+## Edit the content
 
-## Fonctionnalités
+All the content lives in `src/data/`:
 
-**📖 Mise en page multipage**
+| File | What it holds |
+|:---|:---|
+| `profile.js` | Name, links, the about text. Fill in `email` or `linkedin` to show them in `contact`. |
+| `skills.js` | The stack, by category. |
+| `projects.js` | The projects shown in the cards, the shell and the pager. |
+| `journey.js` | The commits of the `git log` timeline. |
 
-**🎨 Stylisation avec Sass permettant une personnalisation facile des couleurs**
-
-**📱 Entièrement responsive**
-
-## 🛠 Instructions d'installation et de configuration
-
-1. Installation: `npm install` 
-
-2. Dans le répertoire du projet, vous pouvez lancer: `npm start`
-
-Cela lancera l'application en mode développement.\
-Ouvrez [http://localhost:3000](http://localhost:3000) pour la visualiser dans le navigateur.
-La page se rafraîchira automatiquement à chaque modification.
-
-## Instructions d'utilisation
-
-Ouvrez le répertoire du projet et naviguez jusqu'à `/src/components/`. <br/>
-Vous y trouverez tous les composants utilisés et pourrez modifier les informations selon vos besoins.
+The shell commands live in `src/shell/commands.jsx` and the virtual file system in `src/shell/fs.js`.

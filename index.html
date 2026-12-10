@@ -1,22 +1,44 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!doctype html>
+<html lang="en" data-theme="bryanos">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#be6adf" />
+    <title>Bryan · Full-stack JS / TS developer</title>
     <meta
       name="description"
-      content="Portfolio de Bryan B. Développeur Web Junior"
+      content="Bryan, full-stack JavaScript / TypeScript developer. Next.js apps end to end, with AI features (Mistral, Claude, RAG). Explore the projects in an interactive terminal."
     />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <title>BryanB-Dev | Portfolio</title>
+    <meta name="theme-color" content="#0b0912" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="https://bryanb-dev.vercel.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bryanb-dev.vercel.app/" />
+    <meta property="og:title" content="Bryan · Full-stack JS / TS developer" />
+    <meta
+      property="og:description"
+      content="Next.js apps end to end, with AI features. A portfolio you can explore like a terminal."
+    />
+    <meta property="og:image" content="https://bryanb-dev.vercel.app/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <script>
+      try {
+        var t = localStorage.getItem('bryanos:theme');
+        if (t) document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>
+      <p style="font-family: monospace; padding: 2rem">
+        This portfolio is an interactive terminal and needs JavaScript. You can find my projects on
+        <a href="https://github.com/BryanB-Dev">github.com/BryanB-Dev</a>.
+      </p>
+    </noscript>
     <div id="root"></div>
-    <script type="module" src="/src/index.jsx"></script>
+    <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
