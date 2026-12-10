@@ -19,7 +19,15 @@ const Pre = ({ children }) => <pre className="out-pre">{children}</pre>;
 
 const projectIds = projects.map((p) => p.id);
 const trackIds = tracks.map((t) => t.id);
-const LINKS = { github: profile.links.github, coffee: profile.links.coffee, source: profile.links.source };
+const LINKS = Object.fromEntries(
+  Object.entries({
+    github: profile.links.github,
+    linkedin: profile.linkedin,
+    coffee: profile.links.coffee,
+    source: profile.links.source,
+  }).filter(([, url]) => url),
+);
+const LINK_NAMES = Object.keys(LINKS).join('|');
 
 function GoTo({ id, label }) {
   const { go } = useActions();
@@ -212,10 +220,10 @@ export const commands = {
   open: {
     group: 'portfolio',
     desc: 'open a project or a link in a new tab',
-    usage: 'open <project|github|coffee|source>',
+    usage: `open <project|${LINK_NAMES}>`,
     complete: () => [...projectIds, ...Object.keys(LINKS)],
     run: ([target], ctx) => {
-      if (!target) return fail(<Err>usage: open &lt;project|github|coffee|source&gt;</Err>);
+      if (!target) return fail(<Err>usage: open &lt;project|{LINK_NAMES}&gt;</Err>);
       const p = byId[target];
       const url = LINKS[target] ?? p?.demo ?? p?.repo;
       if (p && !url) {

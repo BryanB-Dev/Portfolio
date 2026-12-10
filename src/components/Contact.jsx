@@ -5,8 +5,8 @@ import { Ext, prettyUrl } from './ui';
 export function ContactBody() {
   const rows = [
     ['github', profile.links.github],
-    profile.email && ['email', `mailto:${profile.email}`, profile.email],
     profile.linkedin && ['linkedin', profile.linkedin],
+    profile.email && ['email', `mailto:${profile.email}`, profile.email],
     ['coffee', profile.links.coffee],
     ['source', profile.links.source],
   ].filter(Boolean);
@@ -23,7 +23,7 @@ export function ContactBody() {
         ))}
       </dl>
       <p>
-        A project, a question, or just want to say hi? GitHub is the best place to find me. And if this page made
+        A project, a question, or just want to say hi? GitHub and LinkedIn are the best places to find me. And if this page made
         you smile, a coffee is always welcome.
       </p>
     </div>

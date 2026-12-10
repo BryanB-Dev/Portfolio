@@ -35,8 +35,8 @@ const aboutText = [
 
 const contactText = [
   `github    ${profile.links.github}`,
-  profile.email && `email     ${profile.email}`,
   profile.linkedin && `linkedin  ${profile.linkedin}`,
+  profile.email && `email     ${profile.email}`,
   `coffee    ${profile.links.coffee}`,
   `source    ${profile.links.source}`,
 ]

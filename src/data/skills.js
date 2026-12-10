@@ -32,7 +32,7 @@ export const stack = [
   {
     id: 'method',
     label: 'Method',
-    items: ['Agile', 'Kanban', 'User stories', 'Technical specs', 'Tech watch', 'AI project scoping'],
+    items: ['Agile', 'Kanban', 'User stories', 'Technical specs', 'Tech watch'],
   },
   {
     id: 'tools',
