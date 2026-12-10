@@ -38,7 +38,6 @@ const contactText = [
   profile.linkedin && `linkedin  ${profile.linkedin}`,
   profile.email && `email     ${profile.email}`,
   `coffee    ${profile.links.coffee}`,
-  `source    ${profile.links.source}`,
 ]
   .filter(Boolean)
   .join('\n');

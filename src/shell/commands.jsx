@@ -24,7 +24,6 @@ const LINKS = Object.fromEntries(
     github: profile.links.github,
     linkedin: profile.linkedin,
     coffee: profile.links.coffee,
-    source: profile.links.source,
   }).filter(([, url]) => url),
 );
 const LINK_NAMES = Object.keys(LINKS).join('|');

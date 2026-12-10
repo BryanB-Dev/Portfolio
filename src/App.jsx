@@ -17,7 +17,6 @@ import Matrix from './components/Matrix';
 import Boot from './components/Boot';
 import StatusBar from './components/StatusBar';
 import TitleBar from './components/TitleBar';
-import { Ext } from './components/ui';
 
 const SECTION_IDS = SECTIONS.map(([id]) => id);
 // Paths of the previous version of the site, kept so old links still land somewhere useful.
@@ -192,7 +191,6 @@ export default function App() {
             <span>
               © {new Date().getFullYear()} {profile.name} · built with React and Vite, no particles harmed
             </span>
-            <Ext href={profile.links.source}>source on GitHub</Ext>
           </footer>
         </main>
       </div>

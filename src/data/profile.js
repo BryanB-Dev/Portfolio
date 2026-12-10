@@ -9,7 +9,6 @@ export const profile = {
   links: {
     github: 'https://github.com/BryanB-Dev',
     coffee: 'https://www.buymeacoffee.com/bryanb.dev',
-    source: 'https://github.com/BryanB-Dev/Portfolio',
   },
   // Fill these in to show them in `contact` (leave empty to hide them).
   email: '',

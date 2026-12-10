@@ -8,7 +8,6 @@ export function ContactBody() {
     profile.linkedin && ['linkedin', profile.linkedin],
     profile.email && ['email', `mailto:${profile.email}`, profile.email],
     ['coffee', profile.links.coffee],
-    ['source', profile.links.source],
   ].filter(Boolean);
   return (
     <div className="contact">
