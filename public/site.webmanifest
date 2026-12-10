@@ -2,8 +2,8 @@
   "name": "Bryan · Portfolio",
   "short_name": "BryanOS",
   "icons": [
-    { "src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "https://avatars.githubusercontent.com/u/114593798?s=192&v=4", "sizes": "192x192" },
+    { "src": "https://avatars.githubusercontent.com/u/114593798?s=512&v=4", "sizes": "512x512" }
   ],
   "theme_color": "#0b0912",
   "background_color": "#0b0912",
