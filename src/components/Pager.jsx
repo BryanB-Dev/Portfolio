@@ -26,7 +26,7 @@ function ProjectDoc({ p }) {
         </div>
         <div>
           <dt>code</dt>
-          <dd>{p.private ? 'private repository' : 'public on GitHub'}</dd>
+          <dd>{p.private ? 'private repository' : p.coursework ? 'course project, not published' : 'public on GitHub'}</dd>
         </div>
       </dl>
       <h3 className="doc__h">
@@ -84,7 +84,11 @@ function ProjectDoc({ p }) {
           )}
         </dl>
       ) : (
-        <p className="c-muted">The code is private, but I am happy to talk about it.</p>
+        <p className="c-muted">
+          {p.coursework
+            ? 'A course project, not published on GitHub. I am happy to walk you through it.'
+            : 'The code is private, but I am happy to talk about it.'}
+        </p>
       )}
     </article>
   );

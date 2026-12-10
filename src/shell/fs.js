@@ -20,6 +20,7 @@ export function projectText(p) {
   if (p.repo) lines.push(`repo    ${p.repo}`);
   if (p.demo) lines.push(`demo    ${p.demo}`);
   if (p.private) lines.push('repo    private repository');
+  if (p.coursework) lines.push('repo    not published (course project)');
   lines.push('', p.summary, '', ...p.highlights.map((h) => `- ${h}`));
   return lines.join('\n');
 }
@@ -34,8 +35,8 @@ const aboutText = [
 
 const contactText = [
   `github    ${profile.links.github}`,
-  profile.email && `email     ${profile.email}`,
   profile.linkedin && `linkedin  ${profile.linkedin}`,
+  profile.email && `email     ${profile.email}`,
   `coffee    ${profile.links.coffee}`,
   `source    ${profile.links.source}`,
 ]

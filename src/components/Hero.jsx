@@ -42,7 +42,7 @@ export function Neofetch() {
     ['Focus', 'Next.js · Node.js · AI features'],
     ['Uptime', `${years} years of code (since ${profile.codingSince})`],
     ['Packages', `${allSkills.length} tools, ${projects.length} projects`],
-    ['Education', 'OpenClassrooms Web Dev + AI Dev'],
+    ['Education', 'OC Web Dev (Bac+2), AI Dev (Bac+3/4, ongoing)'],
     ['AI', 'Mistral · Claude · LlamaIndex · Hugging Face'],
     ['Shell', 'zsh, interactive (scroll down)'],
     ['Locale', 'fr_FR.UTF-8'],
